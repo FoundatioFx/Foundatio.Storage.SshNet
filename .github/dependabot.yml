@@ -7,6 +7,26 @@ updates:
     interval: weekly
   cooldown:
     default-days: 7
+  groups:
+    foundatio:
+      patterns:
+        - "Foundatio"
+        - "Foundatio.*"
+    testing:
+      patterns:
+        - "xunit*"
+        - "Microsoft.NET.Test.Sdk"
+        - "GitHubActionsTestLogger"
+    build-tools:
+      patterns:
+        - "AsyncFixer"
+        - "MinVer"
+    minor-and-patch:
+      patterns:
+        - "*"
+      update-types:
+        - "minor"
+        - "patch"
 
 - package-ecosystem: "docker-compose"
   directory: "/"
