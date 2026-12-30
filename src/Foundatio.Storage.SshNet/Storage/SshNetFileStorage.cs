@@ -262,6 +262,7 @@ public class SshNetFileStorage : IFileStorage
             await DeleteFileAsync(file.Path, cancellationToken).AnyContext();
             count++;
         }
+
         _logger.LogTrace("Finished deleting {FileCount} files matching {SearchPattern}", count, searchPattern);
 
         return count;
